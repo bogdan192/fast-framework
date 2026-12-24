@@ -20,6 +20,7 @@ This repository is the public home of the FaST concept, its reference architectu
 - [Run the demo](#run-the-architectural-demo): inspect a complete account-and-order journey and two deliberately faulty variants.
 - [Reference architecture](docs/architecture.md) and [evaluation protocol](docs/evaluation.md): implementation details and reproducible experiments.
 - [Mission records and decision rights](docs/mission-records.md): connect intent, tool permissions, validation and accountable review.
+- [Interaction contract](docs/interaction-contract.md): preserve context, distinguish claims from observations, and handle corrections and handoffs.
 - [Press kit](PRESS.md): a concise project description, public links, and release facts.
 
 ## What “fully AI” means here

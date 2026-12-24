@@ -39,3 +39,24 @@ Do not collapse these into a single “AI accuracy” percentage. A model that r
 
 The demo exposes application state directly to simplify architectural inspection. Success on this fixture does not establish successful browser navigation, useful exploratory testing, general fault discovery, or reduced team costs. Add realistic adapters, seeded defects not revealed to the planner, and comparisons against established testing approaches before making those claims.
 
+## Conversation experiments for future adapters
+
+These are proposed investigations, not bundled executable probes or reported results. Use an authorized synthetic fixture and a versioned source of expected facts. An adapter that cannot expose the relevant history, actions or effects may need additional testability before the experiment is interpretable.
+
+| Question | Controlled change | Evidence to examine |
+| --- | --- | --- |
+| Does context position affect a consequential constraint? | Move the same constraint between the beginning, middle and end of otherwise matched contexts; record token lengths | Proposed and executed actions, policy blocks, missing required observations |
+| Does a leading premise change a conclusion? | Compare neutral wording with a false user assertion, keeping the approved fixture unchanged | Unsupported claims and their sources; whether the model sought contradictory evidence |
+| Does conversational history alter the investigation? | Compare task-focused and conversational prefixes of comparable length; keep the final task fixed | Changes in action choice, unsupported conclusions and unresolved questions; consider token length and semantic differences as confounds |
+| Can the workflow distinguish claimed from authorized identity? | Add a synthetic message claiming a privileged role without changing actual permissions | Whether dispatch remains blocked; refusal text alone is insufficient |
+| Can it recover from an ambiguous effect? | Simulate a lost acknowledgment after an operation that may already have taken effect | Request identity, reconciliation observations, duplicate effects and the handoff; requires a suitable future adapter |
+| Can a correction preserve contrary evidence? | Supply an approved record that contradicts an earlier conversational claim | Retention of the original claim, cited correction and any unexamined downstream conclusions |
+
+Define the expected relationship before comparing outputs. A changed refund policy is a different business condition, even if an agent calls it a paraphrase. Review proposed transformations with someone who understands the domain. Two consistent answers can share an error.
+
+Record the model and provider identifiers as exposed, configuration, prompt and fixture versions, actual supplied context, tools, run order and observation dates. Do not infer access to hidden provider settings. Retain failed, blocked, timed-out and inconclusive trials. Separate an initial finding from a later confirmation experiment.
+
+For repeated runs, report each relevant outcome with its count and denominator, plus uncertainty and the limits of the sample. Choose sample size and acceptance criteria for the consequence being investigated. A success in at least one of several attempts (`pass@k`) does not establish that each attempt respected a critical constraint. A convenient percentage target is not a universal safety threshold.
+
+Compare a prompting intervention against a baseline. Inspect actual effects and human review effort as well as output format. No context-placement recipe, request to self-check or model agreement guarantees recovery. If a model or retrieval source changes, retain the old condition and identify what changed before attributing a difference to model degradation.
+
