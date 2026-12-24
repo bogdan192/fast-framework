@@ -48,3 +48,7 @@ LangChain structured output is implemented as a small provider adapter. The bund
 LangSmith tracing captures model calls when enabled. It does not replace the local evidence ledger or provide a preconfigured evaluation dashboard. A future LangSmith dataset should contain the scenario objective, fixture identity, expected invariants, and reference observations. Score task completion, fault detection, unsupported passes, tool violations, latency, and cost separately.
 
 The current loop limits decisions, not total currency spend. Its full-history context grows with the step count. Keep the default bound for initial experiments; token accounting, context compaction, dollar limits, and transport-level cancellation are future work.
+
+## Conversation and recovery boundaries
+
+The [interaction contract](interaction-contract.md) specifies how future adapters should preserve claim provenance, working context and unresolved effects. A conversation or generated summary must not become the authority for changing tool permissions or declaring an effect observed. Proposed checkpoints, source verification and safe resumption are extension requirements; the current demo does not implement them. See the [conversation experiments](evaluation.md#conversation-experiments-for-future-adapters) before making reliability claims about those extensions.
